@@ -16,3 +16,6 @@ for(let item of array){
         SecondLargest = item;
     }
 }
+
+console.log(Largest)
+console.log(SecondLargest)
