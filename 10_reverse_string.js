@@ -1,4 +1,4 @@
-// 1.	Reverse a string 
+// 10.	Reverse a string 
 
 let string = "abcdef";
 
